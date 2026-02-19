@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hola, Soy Andrés Márquez 👋
+
+Mi Github principal es: [@andresgmg](https://github.com/andresgmg)
 
 <!--
 **andreszenta/andreszenta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
